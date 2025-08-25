@@ -1,0 +1,450 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>Event sheet 1</name>
+    <events>
+        <variable constant="0" name="op_score" sid="759168665483701" static="0" type="number">0</variable>
+        <variable constant="0" name="pl_score" sid="881256769083616" static="0" type="number">0</variable>
+        <event-block sid="969322883518822">
+            <conditions>
+                <condition id="-2" name="On start of layout" sid="204744435922060" type="System" />
+            </conditions>
+            <actions>
+                <action id="0" name="Call function" sid="897001814939605" type="Function">
+                    <param id="0" name="Name">&quot;restart&quot;</param>
+                    <param id="1" name="Parameter {n}"></param>
+                </action>
+            </actions>
+        </event-block>
+        <event-group description="" sid="625388134329697" title="Player">
+            <sub-events>
+                <event-block any="1" sid="849308336126035">
+                    <conditions>
+                        <condition id="2" name="Key is down" sid="323531500627687" type="Keyboard">
+                            <param id="0" name="Key">87</param>
+                        </condition>
+                        <condition id="2" name="Key is down" sid="155550578172850" type="Keyboard">
+                            <param id="0" name="Key">38</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-2" name="Set Y" sid="877045232887140" type="spr__pl_racket">
+                            <param id="0" name="Y">Self.Y - Self.speed*dt</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block any="1" sid="663606195580189">
+                    <conditions>
+                        <condition id="2" name="Key is down" sid="343420420444779" type="Keyboard">
+                            <param id="0" name="Key">83</param>
+                        </condition>
+                        <condition id="2" name="Key is down" sid="296293544348226" type="Keyboard">
+                            <param id="0" name="Key">40</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-2" name="Set Y" sid="109843220467579" type="spr__pl_racket">
+                            <param id="0" name="Y">Self.Y + Self.speed*dt</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="772790236132796" title="Opponent">
+            <sub-events>
+                <event-block sid="655951366089863">
+                    <conditions>
+                        <condition id="-14" name="Compare variable" sid="978586804782311" type="System">
+                            <param id="0" name="Variable">pl_score</param>
+                            <param id="1" name="Comparison">5</param>
+                            <param id="2" name="Value">50</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-10" name="Set value" sid="693873597926248" type="spr__op_racket">
+                            <param id="0" name="Instance variable">speed</param>
+                            <param id="1" name="Value">1000</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="236690323221414">
+                    <conditions>
+                        <condition id="-22" name="Else" sid="604677109053532" type="System" />
+                        <condition id="-14" name="Compare variable" sid="961293553485800" type="System">
+                            <param id="0" name="Variable">pl_score</param>
+                            <param id="1" name="Comparison">5</param>
+                            <param id="2" name="Value">40</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-10" name="Set value" sid="440108770776559" type="spr__op_racket">
+                            <param id="0" name="Instance variable">speed</param>
+                            <param id="1" name="Value">800</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="437692439592619">
+                    <conditions>
+                        <condition id="-22" name="Else" sid="275065226242859" type="System" />
+                        <condition id="-14" name="Compare variable" sid="468660413069841" type="System">
+                            <param id="0" name="Variable">pl_score</param>
+                            <param id="1" name="Comparison">5</param>
+                            <param id="2" name="Value">30</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-10" name="Set value" sid="663325790849806" type="spr__op_racket">
+                            <param id="0" name="Instance variable">speed</param>
+                            <param id="1" name="Value">600</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="516506428818184">
+                    <conditions>
+                        <condition id="-22" name="Else" sid="838615308321481" type="System" />
+                        <condition id="-14" name="Compare variable" sid="979381441041038" type="System">
+                            <param id="0" name="Variable">pl_score</param>
+                            <param id="1" name="Comparison">5</param>
+                            <param id="2" name="Value">20</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-10" name="Set value" sid="479523832239301" type="spr__op_racket">
+                            <param id="0" name="Instance variable">speed</param>
+                            <param id="1" name="Value">400</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="135016148653351">
+                    <conditions>
+                        <condition id="-22" name="Else" sid="439953160740239" type="System" />
+                        <condition id="-14" name="Compare variable" sid="210860687487793" type="System">
+                            <param id="0" name="Variable">pl_score</param>
+                            <param id="1" name="Comparison">5</param>
+                            <param id="2" name="Value">10</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-10" name="Set value" sid="491642934673442" type="spr__op_racket">
+                            <param id="0" name="Instance variable">speed</param>
+                            <param id="1" name="Value">200</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="152809809899920">
+                    <conditions>
+                        <condition id="-22" name="Else" sid="980141516330388" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="-10" name="Set value" sid="867993362502350" type="spr__op_racket">
+                            <param id="0" name="Instance variable">speed</param>
+                            <param id="1" name="Value">100</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="569103913529184">
+                    <conditions>
+                        <condition id="-2" name="Compare Y" sid="338368702434781" type="spr__op_racket">
+                            <param id="0" name="Comparison">4</param>
+                            <param id="1" name="Y co-ordinate">spr___ball.Y</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-10" name="Set value" sid="714602185187139" type="spr__op_racket">
+                            <param id="0" name="Instance variable">direction</param>
+                            <param id="1" name="Value">&quot;U&quot;</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="348054056960518">
+                    <conditions>
+                        <condition id="-2" name="Compare Y" sid="722841189196376" type="spr__op_racket">
+                            <param id="0" name="Comparison">2</param>
+                            <param id="1" name="Y co-ordinate">spr___ball.Y</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-10" name="Set value" sid="431890824604250" type="spr__op_racket">
+                            <param id="0" name="Instance variable">direction</param>
+                            <param id="1" name="Value">&quot;D&quot;</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="534285757044797">
+                    <conditions>
+                        <condition id="-2" name="Compare Y" sid="508923259320371" type="spr__op_racket">
+                            <param id="0" name="Comparison">0</param>
+                            <param id="1" name="Y co-ordinate">spr___ball.Y</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-10" name="Set value" sid="659550837183710" type="spr__op_racket">
+                            <param id="0" name="Instance variable">direction</param>
+                            <param id="1" name="Value">&quot;No&quot;</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="700028983922300">
+                    <conditions>
+                        <condition id="-7" name="Compare instance variable" sid="411108642722774" type="spr__op_racket">
+                            <param id="0" name="Instance variable">direction</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">&quot;U&quot;</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-2" name="Set Y" sid="235350083700477" type="spr__op_racket">
+                            <param id="0" name="Y">Self.Y - Self.speed*dt</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="787227451676590">
+                    <conditions>
+                        <condition id="-7" name="Compare instance variable" sid="690545777505481" type="spr__op_racket">
+                            <param id="0" name="Instance variable">direction</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">&quot;D&quot;</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-2" name="Set Y" sid="166567609752040" type="spr__op_racket">
+                            <param id="0" name="Y">Self.Y + Self.speed*dt</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="637294825935647" title="Ball">
+            <sub-events>
+                <event-block sid="270980506862924">
+                    <conditions>
+                        <condition id="-7" name="Compare instance variable" sid="645846488638545" type="spr___ball">
+                            <param id="0" name="Instance variable">dir_x</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">&quot;L&quot;</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-1" name="Set X" sid="470591059601483" type="spr___ball">
+                            <param id="0" name="X">Self.X - self.speed_x*dt</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="700126813507110">
+                    <conditions>
+                        <condition id="-22" name="Else" sid="271776328255492" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="-1" name="Set X" sid="566258782322128" type="spr___ball">
+                            <param id="0" name="X">Self.X + self.speed_x*dt</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="767441005861225">
+                    <conditions>
+                        <condition id="-7" name="Compare instance variable" sid="306623294075305" type="spr___ball">
+                            <param id="0" name="Instance variable">dir_y</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">&quot;U&quot;</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-2" name="Set Y" sid="690018216938371" type="spr___ball">
+                            <param id="0" name="Y">Self.Y - self.speed_y*dt</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="859614442048710">
+                    <conditions>
+                        <condition id="-22" name="Else" sid="456775480093953" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="-2" name="Set Y" sid="511134134223509" type="spr___ball">
+                            <param id="0" name="Y">Self.Y + self.speed_y*dt</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="471636127980252">
+                    <conditions>
+                        <condition id="0" name="On collision with another object" sid="634013826097869" type="spr___ball">
+                            <param id="0" name="Object">tb__ver</param>
+                        </condition>
+                    </conditions>
+                    <actions />
+                    <sub-events>
+                        <event-block sid="520734007688762">
+                            <conditions>
+                                <condition id="-7" name="Compare instance variable" sid="861758133565514" type="spr___ball">
+                                    <param id="0" name="Instance variable">dir_y</param>
+                                    <param id="1" name="Comparison">0</param>
+                                    <param id="2" name="Value">&quot;U&quot;</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="-10" name="Set value" sid="467179686244833" type="spr___ball">
+                                    <param id="0" name="Instance variable">dir_y</param>
+                                    <param id="1" name="Value">&quot;D&quot;</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block sid="870230581746416">
+                            <conditions>
+                                <condition id="-22" name="Else" sid="780226615653992" type="System" />
+                            </conditions>
+                            <actions>
+                                <action id="-10" name="Set value" sid="453214003401809" type="spr___ball">
+                                    <param id="0" name="Instance variable">dir_y</param>
+                                    <param id="1" name="Value">&quot;U&quot;</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                    </sub-events>
+                </event-block>
+                <event-block sid="253844267459708">
+                    <conditions>
+                        <condition id="0" name="On collision with another object" sid="564275980764224" type="spr___ball">
+                            <param id="0" name="Object">tb__hor</param>
+                        </condition>
+                    </conditions>
+                    <actions />
+                    <sub-events>
+                        <event-block sid="813314762540572">
+                            <conditions>
+                                <condition id="-7" name="Compare instance variable" sid="173885303400744" type="spr___ball">
+                                    <param id="0" name="Instance variable">dir_x</param>
+                                    <param id="1" name="Comparison">0</param>
+                                    <param id="2" name="Value">&quot;L&quot;</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="-10" name="Add to" sid="594897437130004" type="System">
+                                    <param id="0" name="Variable">op_score</param>
+                                    <param id="1" name="Value">1</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block sid="490675445852711">
+                            <conditions>
+                                <condition id="-22" name="Else" sid="385906362619814" type="System" />
+                            </conditions>
+                            <actions>
+                                <action id="-10" name="Add to" sid="426529555326266" type="System">
+                                    <param id="0" name="Variable">pl_score</param>
+                                    <param id="1" name="Value">1</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block sid="931811287402379">
+                            <conditions />
+                            <actions>
+                                <action id="-9" name="Destroy" sid="344269130357265" type="spr___ball" />
+                                <action id="-16" name="Wait" sid="765748015210557" type="System">
+                                    <param id="0" name="Seconds">1.0</param>
+                                </action>
+                                <action id="0" name="Call function" sid="171231215892051" type="Function">
+                                    <param id="0" name="Name">&quot;restart&quot;</param>
+                                    <param id="1" name="Parameter {n}"></param>
+                                </action>
+                            </actions>
+                        </event-block>
+                    </sub-events>
+                </event-block>
+                <event-block sid="556393415549471">
+                    <conditions>
+                        <condition id="0" name="On collision with another object" sid="425419624515405" type="spr___ball">
+                            <param id="0" name="Object">spr__pl_racket</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-10" name="Set value" sid="367041517269184" type="spr___ball">
+                            <param id="0" name="Instance variable">dir_x</param>
+                            <param id="1" name="Value">&quot;R&quot;</param>
+                        </action>
+                        <action id="-10" name="Set value" sid="405120329624392" type="spr___ball">
+                            <param id="0" name="Instance variable">speed_x</param>
+                            <param id="1" name="Value">Self.speed_x + 20</param>
+                        </action>
+                        <action id="-10" name="Set value" sid="567452420772368" type="spr___ball">
+                            <param id="0" name="Instance variable">speed_y</param>
+                            <param id="1" name="Value">Self.speed_y + 20</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="754825422793570">
+                    <conditions>
+                        <condition id="0" name="On collision with another object" sid="779702485850356" type="spr___ball">
+                            <param id="0" name="Object">spr__op_racket</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-10" name="Set value" sid="507697425579952" type="spr___ball">
+                            <param id="0" name="Instance variable">dir_x</param>
+                            <param id="1" name="Value">&quot;L&quot;</param>
+                        </action>
+                        <action id="-10" name="Set value" sid="277113138984991" type="spr___ball">
+                            <param id="0" name="Instance variable">speed_x</param>
+                            <param id="1" name="Value">Self.speed_x + 20</param>
+                        </action>
+                        <action id="-10" name="Set value" sid="395764382885950" type="spr___ball">
+                            <param id="0" name="Instance variable">speed_y</param>
+                            <param id="1" name="Value">Self.speed_y + 20</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-block sid="750229587014371">
+            <conditions>
+                <condition id="-1" name="Every tick" sid="744332973633623" type="System" />
+            </conditions>
+            <actions>
+                <action id="0" name="Set text" sid="120598521787725" type="txt__debug">
+                    <param id="0" name="Text">spr___ball.speed_x</param>
+                </action>
+                <action id="0" name="Set text" sid="746246582413501" type="txt__debug2">
+                    <param id="0" name="Text">spr___ball.speed_y</param>
+                </action>
+                <action id="0" name="Set text" sid="307772146238534" type="txt__pl_score">
+                    <param id="0" name="Text">pl_score</param>
+                </action>
+                <action id="0" name="Set text" sid="136287020264049" type="txt__op_score">
+                    <param id="0" name="Text">op_score</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-group description="" sid="396519468544202" title="Functions">
+            <sub-events>
+                <event-block sid="372699368357112">
+                    <conditions>
+                        <condition id="0" name="On function" sid="367756160250381" type="Function">
+                            <param id="0" name="Name">&quot;restart&quot;</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Spawn another object" sid="474976450675038" type="spr__spawn">
+                            <param id="0" name="Object">spr___ball</param>
+                            <param id="1" name="Layer">0</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="-10" name="Set value" sid="427865218350119" type="spr___ball">
+                            <param id="0" name="Instance variable">dir_x</param>
+                            <param id="1" name="Value">choose(&quot;L&quot;, &quot;R&quot;)</param>
+                        </action>
+                        <action id="-10" name="Set value" sid="604279277825788" type="spr___ball">
+                            <param id="0" name="Instance variable">dir_y</param>
+                            <param id="1" name="Value">choose(&quot;U&quot;, &quot;D&quot;)</param>
+                        </action>
+                        <action id="-10" name="Set value" sid="294539875047147" type="spr___ball">
+                            <param id="0" name="Instance variable">speed_x</param>
+                            <param id="1" name="Value">random(300, 400)</param>
+                        </action>
+                        <action id="-10" name="Set value" sid="238129577376458" type="spr___ball">
+                            <param id="0" name="Instance variable">speed_y</param>
+                            <param id="1" name="Value">random(300, 400)</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+    </events>
+</c2eventsheet>
